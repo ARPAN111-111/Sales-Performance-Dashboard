@@ -1,0 +1,43 @@
+product_id,product_name,product_category
+PROD-0001,Sugar,Groceries
+PROD-0002,Sunscreen,Beauty
+PROD-0003,Sofa,Furniture
+PROD-0004,Bed Frame,Furniture
+PROD-0005,Cooking Oil,Groceries
+PROD-0006,Self-Help Book,Books
+PROD-0007,Saree,Clothing
+PROD-0008,Kurta,Clothing
+PROD-0009,Wardrobe,Furniture
+PROD-0010,Dal (1Kg),Groceries
+PROD-0011,Lipstick,Beauty
+PROD-0012,Cook Book,Books
+PROD-0013,T-Shirt,Clothing
+PROD-0014,Chair,Furniture
+PROD-0015,Dress,Clothing
+PROD-0016,Tablet,Electronics
+PROD-0017,Jacket,Clothing
+PROD-0018,Headphones,Electronics
+PROD-0019,Dumbbells,Sports
+PROD-0020,Comic Book,Books
+PROD-0021,Football,Sports
+PROD-0022,Laptop,Electronics
+PROD-0023,Cricket Bat,Sports
+PROD-0024,Hair Oil,Beauty
+PROD-0025,Bookshelf,Furniture
+PROD-0026,Camera,Electronics
+PROD-0027,Jeans,Clothing
+PROD-0028,Tennis Racket,Sports
+PROD-0029,Desk,Furniture
+PROD-0030,Face Cream,Beauty
+PROD-0031,Fiction Novel,Books
+PROD-0032,Cycle,Sports
+PROD-0033,Smartwatch,Electronics
+PROD-0034,Textbook,Books
+PROD-0035,Rice (5Kg),Groceries
+PROD-0036,Tea,Groceries
+PROD-0037,Flour,Groceries
+PROD-0038,Perfume,Beauty
+PROD-0039,Yoga Mat,Sports
+PROD-0040,Smartphone,Electronics
+PROD-0041,Biography,Books
+PROD-0042,Shampoo,Beauty
